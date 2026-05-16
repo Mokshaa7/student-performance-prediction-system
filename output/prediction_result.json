@@ -1,0 +1,17 @@
+{
+  "sample_input": [
+    5,
+    80,
+    70,
+    7,
+    1
+  ],
+  "predicted_score": 90.68868386801354,
+  "features": [
+    "study_hours",
+    "attendance",
+    "previous_marks",
+    "sleep_hours",
+    "extracurricular"
+  ]
+}
